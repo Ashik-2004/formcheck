@@ -1,0 +1,8 @@
+{
+  "name": "FormCheck",
+  "description": "Real-time exercise posture detection using device camera and MoveNet.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
